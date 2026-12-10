@@ -2,6 +2,11 @@
 
 All notable changes to the server setup. Newest entries at the top.
 
+## 2026-12-10
+- Changed: Updated Portainer CE to the most recent version
+- Changed: Updated Pi-hole to the most recent version
+- Notes: When updating pihole, if Web UI does not have permissions to edit settings, delete etc-dnsmasq and etc-pihole directories and run again
+
 ## 2026-10-01
 - Added: Tailscale on the server for VPN remote access (no port forwarding)
 - Changed: Pi-hole set as the global DNS nameserver for the tailnet, and configured to accept queries from the Tailscale interface
