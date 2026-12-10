@@ -5,6 +5,7 @@ All notable changes to the server setup. Newest entries at the top.
 ## 2026-12-10
 - Changed: Updated Portainer CE to the most recent version
 - Changed: Updated Pi-hole to the most recent version
+- Changer: Updated Debian Trixie from version 13.7 to 13.8
 - Notes: When updating pihole, if Web UI does not have permissions to edit settings, delete etc-dnsmasq and etc-pihole directories and run again
 
 ## 2026-10-01
