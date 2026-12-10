@@ -65,3 +65,4 @@ Check release notes for gravity database schema changes before major version bum
 
 ## Notes
 Chosen over router-level ad blocking because it also gives per-client query logs and works even when devices leave the LAN (via Tailscale).
+When updating, if Web UI does not have permissions, delete etc-dnsmasq and etc-pihole directories and run again 
