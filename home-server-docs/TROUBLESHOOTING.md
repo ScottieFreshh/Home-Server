@@ -13,6 +13,19 @@ Keep this as a running log of real problems you hit and how you fixed them. Sear
 ```
 
 ---
+### Uptime Kuma not properly notifying services — 2026-12-10
+**Symptom:** Reporting updated services as down
+**Affected service(s):** Pihole and Portainer
+**Cause:** Container name changed
+**Fix:** Updated settings with new container names
+**Prevention (if applicable):**
+
+### Pihole Web UI permission errors — 2026-12-10
+**Symptom:** Could not edit settings for upstream dns on the pihole settings due to permission denials 
+**Affected service(s):** Internet access with Tailscale devices pointing towards pihole dns
+**Cause:** Fresh pihole image didn't have access to old directories 
+**Fix:** Delete old directories then fresh install
+**Prevention (if applicable):**
 
 ### Temporary Failure Resolving deb.debian.org— 2026-09-30
 **Symptom:** Could not download packages
